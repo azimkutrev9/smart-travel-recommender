@@ -1,0 +1,37 @@
+destination,country,region,avg_daily_budget_eur,ideal_duration_days,travel_type,best_season,tags,profile_label,description
+Rome,Italy,Southern Europe,135,4,cultural,spring,"history museums architecture gastronomy ancient landmarks",Cultural Explorer,Вечният град с антична архитектура музеи и автентична италианска кухня.
+Paris,France,Western Europe,165,4,cultural,spring,"art museums romance architecture gastronomy fashion",Cultural Explorer,Световна столица на изкуството музеите архитектурата и кулинарията.
+Barcelona,Spain,Southern Europe,130,5,city_break,spring,"architecture beach nightlife gastronomy art culture",City Break,Динамичен средиземноморски град съчетаващ архитектурата на Гауди плаж и нощен живот.
+Athens,Greece,Southern Europe,95,3,cultural,autumn,"history ancient ruins gastronomy warm sea culture",Cultural Explorer,Люлка на античната цивилизация с достъпни цени и богата местна кухня.
+Santorini,Greece,Southern Europe,190,4,beach,summer,"island sea sunset romance luxury views",Luxury Escape,Емблематичен гръцки остров с бели къщи вулканични плажове и панорамни залези.
+Lisbon,Portugal,Southern Europe,115,4,city_break,autumn,"ocean viewpoints history tram gastronomy culture",City Break,Слънчева атлантическа столица с исторически квартали панорамни площадки и морска храна.
+Prague,Czech Republic,Central Europe,85,3,city_break,autumn,"architecture history castles beer budget culture",City Break,Приказна централноевропейска архитектура исторически мостове и отличен бюджет.
+Vienna,Austria,Central Europe,140,3,cultural,winter,"classical music palaces museums coffee architecture",Cultural Explorer,Имперски дворци музеи от световна класа и традиционна виенска култура.
+Amsterdam,Netherlands,Western Europe,160,3,city_break,spring,"canals museums cycling art nightlife architecture",City Break,Живописни канали световни художествени галерии и модерна градска атмосфера.
+Bansko,Bulgaria,Eastern Europe,55,4,adventure,winter,"skiing mountains snow spa nature budget",Budget Adventure,Водещ зимен курорт в Пирин с отлични писти планински преходи и достъпни цени.
+Plovdiv,Bulgaria,Eastern Europe,50,2,cultural,spring,"history ancient theater art culture gastronomy budget",Cultural Explorer,Най-старият жив град в Европа с античен театър Стария град и артистичния Капана.
+Sozopol,Bulgaria,Eastern Europe,65,5,beach,summer,"sea beach history old town summer budget",Beach & Relaxation,Живописен черноморски град съчетаващ пясъчни плажове и възрожденска архитектура.
+Istanbul,Turkey,Middle East,80,4,cultural,spring,"history bazaars gastronomy mosques culture architecture",Cultural Explorer,Мост между Европа и Азия с величествени джамии пазари и богата кухня.
+Antalya,Turkey,Middle East,90,6,beach,summer,"all inclusive sea beach resorts warm nature",Beach & Relaxation,Средиземноморска ривиера с кристално море курорти и антични забележителности.
+Dubrovnik,Croatia,Southern Europe,145,4,beach,summer,"adriatic sea old town walls history views",Beach & Relaxation,Исторически крепостни стени над Адриатическо море и живописни заливи.
+Kotor,Montenegro,Southern Europe,85,4,nature,summer,"fjords mountains sea old town hiking budget",Nature Retreat,Драматичен залив обграден от планини старинни улички и еко пътеки.
+Reykjavik,Iceland,Northern Europe,220,6,nature,winter,"northern lights glaciers waterfalls hot springs adventure",Nature Retreat,Земя на ледници гейзери водопади и северно сияние за любители на дивата природа.
+Interlaken,Switzerland,Western Europe,240,5,adventure,summer,"alps hiking lakes mountains paragliding luxury",Luxury Escape,Алпийски рай между две езера с панорамни влакове и планински приключения.
+London,United Kingdom,Western Europe,180,4,city_break,spring,"museums theater history shopping culture landmarks",City Break,Космополитен мегаполис с безплатни музеи театри и емблематични забележителности.
+Edinburgh,United Kingdom,Northern Europe,135,3,cultural,autumn,"castles history literature architecture highlands culture",Cultural Explorer,Средновековна атмосфера замъци и мистична шотландска история.
+Stockholm,Sweden,Northern Europe,165,3,city_break,summer,"islands architecture design museums nature nordic",City Break,Скандинавски дизайн музеи и град разположен върху 14 живописни острова.
+Krakow,Poland,Central Europe,70,3,cultural,autumn,"history castles architecture budget culture gastronomy",Cultural Explorer,Запазен средновековен център богата история и много достъпен бюджет.
+Budapest,Hungary,Central Europe,80,4,city_break,autumn,"thermal baths architecture danube nightlife budget",City Break,Термални бани величествен парламент край Дунав и оживена вечерна сцена.
+Marrakech,Morocco,Africa,75,5,cultural,spring,"markets desert culture architecture gastronomy adventure",Budget Adventure,Екзотични пазари традиционни риади и близост до Атласките планини и Сахара.
+Cairo,Egypt,Africa,70,5,cultural,winter,"pyramids ancient history museums desert culture",Budget Adventure,Древните пирамиди в Гиза сфинксът и хилядолетна история по поречието на Нил.
+Dubai,United Arab Emirates,Middle East,210,5,city_break,winter,"luxury skyscrapers desert shopping beaches modern",Luxury Escape,Ултрамодерна архитектура пустинни сафарита и луксозни плажни комплекси.
+Tokyo,Japan,East Asia,150,7,city_break,spring,"technology culture gastronomy temples neon modern",City Break,Уникален сблъсък между футуристични технологии и древни шинтоистки храмове.
+Kyoto,Japan,East Asia,135,5,cultural,autumn,"temples gardens tradition culture history zen",Cultural Explorer,Културното сърце на Япония с бамбукови гори традиционни храмове и чаени церемонии.
+Bali,Indonesia,Southeast Asia,65,8,nature,summer,"temples beaches surfing jungle wellness yoga",Nature Retreat,Тропически остров с оризови тераси сърф плажове и спокойна духовна атмосфера.
+Bangkok,Thailand,Southeast Asia,60,6,city_break,winter,"street food temples nightlife markets budget culture",Budget Adventure,Оживена азиатска столица с храмове плаващи пазари и световноизвестна улична храна.
+Phuket,Thailand,Southeast Asia,75,7,beach,winter,"tropical islands sea diving beaches warm relaxation",Beach & Relaxation,Тропически плажове екзотични острови и топло море през зимните месеци.
+Maldives,South Asia,South Asia,280,6,beach,winter,"luxury overwater villas coral reefs diving romance",Luxury Escape,Кристални лагуни коралови рифове и уединени вили над водата.
+New York,United States,North America,230,5,city_break,autumn,"skyscrapers broadway museums shopping culture energy",City Break,Емблематичен световен център на културата изкуството и градската динамика.
+Cusco,Peru,South America,75,6,adventure,summer,"machu picchu trekking mountains history incas adventure",Budget Adventure,Вратата към Мачу Пикчу с високопланински преходи и наследство на инките.
+Costa Rica,Costa Rica,Central America,115,7,nature,winter,"rainforest wildlife volcanoes beaches eco adventure",Nature Retreat,Екотуризъм тропически джунгли вулкани и биоразнообразие между два океана.
+Tenerife,Spain,Southern Europe,105,6,beach,winter,"volcano beaches warm climate hiking ocean relaxation",Beach & Relaxation,Островът на вечната пролет с вулкана Тейде и целогодишни плажове.
